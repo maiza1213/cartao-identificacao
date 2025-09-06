@@ -1,0 +1,38 @@
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  text-align: center;
+  max-width: 300px;
+  margin: 40px auto;
+}
+
+.foto {
+  margin: 0 auto 16px;
+  width: 120px;
+  height: 120px;
+  border: 4px solid #deb8ff; 
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.nome {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.matricula {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 16px;
+}
+
+.botao-home {
+  --background: #6ca5fa; 
+  --color: white;         
+  --border-radius: 12px;   
+  --font-size: 16px;
+}
+
